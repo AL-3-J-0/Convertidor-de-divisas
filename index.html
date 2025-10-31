@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Divisas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Conversor de Divisas</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#acerca">Acerca de</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="card">
+      <label for="amount">Monto:</label>
+      <input type="number" id="amount" placeholder="Ingrese monto" min="0">
+
+      <label for="fromCurrency">Moneda origen:</label>
+      <select id="fromCurrency"></select>
+
+      <label for="toCurrency">Moneda destino:</label>
+      <select id="toCurrency"></select>
+
+      <button id="convertBtn">Convertir</button>
+
+      <div id="result"></div>
+      <small id="timestamp"></small>
+    </section>
+
+    <section id="acerca" class="card">
+      <h2>Acerca de</h2>
+      <p>Aplicación creada por <strong>Alejandro</strong>.</p>
+      <p>Convierte de forma sencilla entre 20 divisas internacionales.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Contacto: alejandromogollon92@gmail.com</p>
+  </footer>
+  <script src="index.js"></script>
+</body>
+</html>
